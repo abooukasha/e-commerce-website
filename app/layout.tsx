@@ -1,15 +1,73 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
+import Image from "next/image";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const nexa = localFont({
+  src: [
+    {
+      path: "./fonts/Nexa/Nexa-Black.ttf",
+      weight: "900",
+      style: "normal",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-BlackItalic.ttf",
+      weight: "900",
+      style: "italic",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-Bold.ttf",
+      weight: "700",
+      style: "normal",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-BoldItalic.ttf",
+      weight: "700",
+      style: "italic",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-Book.ttf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-BookItalic.ttf",
+      weight: "400",
+      style: "italic",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-Heavy.ttf",
+      weight: "800",
+      style: "normal",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-HeavyItalic.ttf",
+      weight: "800",
+      style: "italic",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-Light.ttf",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-LightItalic.ttf",
+      weight: "300",
+      style: "italic",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-Light.ttf",
+      weight: "100",
+      style: "normal",
+    },
+    {
+      path: "./fonts/Nexa/Nexa-LightItalic.ttf",
+      weight: "100",
+      style: "normal",
+    },
+    // add more here for Medium, Bold, etc.
+  ],
+  variable: "--font-nexa",
 });
 
 export const metadata: Metadata = {
@@ -25,9 +83,43 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${nexa.variable} bg-white min-h-screen w-full p-8 px-35 pt-30`}
       >
+        <div className="fixed top-0 left-0 right-0 w-full bg-white z-50 px-35">
+          {/* Navbar row */}
+          <div className="flex justify-between items-center pb-5">
+            <div>
+              <Image src="/eCom.png" width={80} height={37.1} alt="eCom-logo" />
+            </div>
+            <div className="flex gap-5">
+              <Image src="/search.png" width={24} height={24} alt="Search" />
+              <Image
+                src="/shopping-cart.png"
+                width={24}
+                height={24}
+                alt="Cart"
+              />
+              <Image src="/🎨 Color.png" width={24} height={24} alt="Color" />
+            </div>
+          </div>
+
+          {/* Divider line */}
+          <hr className="border-t border-gray-300" />
+        </div>
+
         {children}
+        <div className="flex justify-between pt-10">
+          <div className="flex gap-10">
+            <Image src="/eCom.png" width={80} height={37.1} alt="eCom-logo" />
+            <p>© Copyrightecomteam2020</p>
+          </div>
+          <div className="flex gap-5">
+            <Image src="/search.png" width={24} height={24} alt="Search" />
+            <Image src="/search.png" width={24} height={24} alt="Search" />
+            <Image src="/search.png" width={24} height={24} alt="Search" />
+            <Image src="/search.png" width={24} height={24} alt="Search" />
+          </div>
+        </div>
       </body>
     </html>
   );

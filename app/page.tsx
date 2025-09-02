@@ -1,103 +1,221 @@
 import Image from "next/image";
+import Text from "./components/Text";
+import Button from "./components/Button";
+import Card from "./components/Card";
+import ItemCard from "./components/ItemCard";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+    <div>
+      <section className="pb-14">
+        <div>
+          <div className="flex justify-between">
+            <div>
+              <Text className="font-extrabold text-6xl pb-5">
+                <h1>
+                  SHOPPING MADE <br></br> EASY AND FUN
+                </h1>
+              </Text>
+              <Text className="pb-5 text-base">
+                Lorem ipsum dolor sit amet, consectetur adipiscing
+                <br></br> elit. Sit mattis vehicula et justo, lorem
+                <br></br> pulvinar ornare aliquam scelerisque
+              </Text>
+              <div className="flex gap-4 pb-30">
+                <Button className=" " variant="primary">
+                  SIGN UP
+                </Button>
+                <Button className=" " variant="secondary">
+                  <div className="flex gap-5">
+                    <p>SHOP NOW</p>
+                    <Image
+                      src="/arrow-ios-right.svg"
+                      width={20}
+                      height={10}
+                      alt="Chair-image"
+                    />
+                  </div>
+                </Button>
+              </div>
+            </div>
+            <div>
+              {" "}
+              <Image
+                src="/Rectangle 2.png"
+                width={364}
+                height={461}
+                alt="Chair-image"
+                className="pb-10"
+              />
+            </div>
+          </div>
+          <div className="flex justify-between">
+            <div className="flex gap-10">
+              <div className="flex gap-5">
+                <Text>INSTAGRAM</Text>
+                <Text>TWITTER</Text>
+                <Text>FACEBOOK</Text>
+                <Text>LINKEDIN</Text>
+              </div>
+              <Image
+                src="/Group 132.png"
+                width={15}
+                height={10}
+                alt="eCom-logo"
+              />
+            </div>
+            <div className="flex">
+              <Image
+                src="/Group 11.png"
+                width={30}
+                height={30}
+                alt="eCom-logo"
+              />
+              <Image
+                src="/Rectangle 9.png"
+                width={30}
+                height={30}
+                alt="eCom-logo"
+              />
+            </div>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </section>
+      <section className="pb-10">
+        <text className="mb-5">COLLECTIONS</text>
+        <div className="flex gap-5 pt-10 ">
+          <Card className="border " />
+          <Card className="border" />
+          <Card className="border " />
+        </div>
+      </section>
+      <hr className="pb-20"></hr>
+      <section className="w-full border p-10 mb-20">
+        <Text className="pb-5">ABOUT US</Text>
+        <Text className="pb-5">
+          Lorem ipsum dolor sit amet, consectetur<br></br> adipiscing elit. Sit
+          mattis vehicula et justo,<br></br> lorem pulvinar ornare aliquam
+          scelerisque.<br></br> Aliquam metus diam condimentum hendrerit
+          <br></br> nulla. Diam dolor arcu, nunc nibh.
+        </Text>
+        <Button className=" " variant="secondary">
+          <div className="flex gap-5">
+            <p>SHOP NOW</p>
+            <Image
+              src="/arrow-ios-right.svg"
+              width={20}
+              height={10}
+              alt="Chair-image"
+            />
+          </div>
+        </Button>
+      </section>
+      <hr className="pb-20"></hr>
+      <section>
+        <Text className="pb-5">CATEGORIES</Text>
+        <div className="flex justify-between pb-10">
+          <div className="flex gap-5">
+            <h3>ALL</h3>
+            <h3>CLOTHING</h3>
+            <h3>FURNITURE</h3>
+            <h3>TECH</h3>
+          </div>
+          <div>
+            <input
+              type="search"
+              id="search-input"
+              name="q"
+              placeholder="Search..."
+              className="border px-20 py-1"
+            ></input>
+          </div>
+        </div>
+        <div className="flex flex-wrap gap-6 justify-between pb-10">
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+          <ItemCard image="/Rectangle 2.png" label="shoes" price="50" />
+        </div>
+        <div className="flex items-center justify-center pb-20">
+          <Button className="" variant="secondary">
+            <div className="flex gap-5">
+              <p>LOAD MORE</p>
+              <Image
+                src="/arrow-ios-right.svg"
+                width={20}
+                height={10}
+                alt="Chair-image"
+              />
+            </div>
+          </Button>
+        </div>
+        <hr className="pb-10"></hr>
+      </section>
+      <section className="pb-20">
+        <Text className="pb-10">CONTACT</Text>
+        <div className="flex justify-between">
+          <div>
+            <div className="flex gap-5 pb-5">
+              <Image src="/search.png" width={24} height={24} alt="Search" />
+              <p>+2347 088 45 2345</p>
+            </div>
+            <div className="flex gap-5 pb-5">
+              <Image src="/search.png" width={24} height={24} alt="Search" />
+              <p>+2347 088 45 2345</p>
+            </div>
+            <div className="flex gap-5 pb-10">
+              <Image src="/search.png" width={24} height={24} alt="Search" />
+              <p>+2347 088 45 2345</p>
+            </div>
+            <div className="flex gap-5">
+              <Image src="/search.png" width={24} height={24} alt="Search" />
+              <Image src="/search.png" width={24} height={24} alt="Search" />
+              <Image src="/search.png" width={24} height={24} alt="Search" />
+              <Image src="/search.png" width={24} height={24} alt="Search" />
+            </div>
+          </div>
+
+          <div>
+            <Text className="pb-2">SUBSCRIBE TO OUR NEWSLETTER</Text>
+            <p className="pb-2">
+              Lorem ipsum dolor sit amet, consectetur <br></br> adipiscing elit.
+              Sit mattis vehicula et{" "}
+            </p>
+            <div className="flex flex-col gap-5">
+              <input
+                type="email"
+                id="search-input"
+                name="q"
+                placeholder="Search..."
+                className="border pb-2 px-20 py-5 rounded-md"
+              ></input>
+              <Button
+                className=" border pb-2 px-20 py-5 rounded-md"
+                variant="primary"
+              >
+                SIGN UP
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr className="pb-10"></hr>
+      <div className="flex justify-between pb-10">
+        <h1>ABOUT US</h1>
+        <h1>SHOP</h1>
+        <h1>COLLECTION</h1>
+        <h1>CONTACT</h1>
+        <h1>FAQS</h1>
+      </div>
+      <hr></hr>
     </div>
   );
 }
